@@ -1,21 +1,21 @@
 export default function Contact() {
   return (
-    <section id="contact" className="py-20 bg-off-white scroll-mt-16">
+    <section id="contact" className="py-20 bg-surface scroll-mt-16">
       <div className="max-w-7xl mx-auto px-5 lg:px-10">
         {/* Header */}
         <div className="mb-12">
           <p className="section-label mb-3">Find Us</p>
-          <h2 className="font-display text-[48px] sm:text-[56px] font-light text-charcoal leading-tight">
-            Visit Noor Clinic
+          <h2 className="font-display text-[48px] sm:text-[56px] font-light text-text-primary leading-tight">
+            Visit Maris Clinic
           </h2>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          {/* Map */}
+          {/* Map — Jumeirah 1 */}
           <div className="overflow-hidden border border-border h-[380px] lg:h-full min-h-[300px]">
             <iframe
-              title="Noor Clinic — Business Bay, Dubai"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3610.178!2d55.2617!3d25.1865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f69a7b2b0b0b1%3A0x0!2sBusiness%20Bay%2C%20Dubai!5e0!3m2!1sen!2sae!4v1700000000000"
+              title="Maris Aesthetic Clinic — Jumeirah 1, Dubai"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.5!2d55.2488!3d25.2048!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f696f48c3e7a1%3A0x0!2sJumeirah%201%2C%20Dubai!5e0!3m2!1sen!2sae!4v1700000000000"
               width="100%"
               height="100%"
               style={{ border: 0, minHeight: '300px' }}
@@ -26,9 +26,9 @@ export default function Contact() {
           </div>
 
           {/* Contact details */}
-          <div className="bg-white border border-border p-8 sm:p-10 flex flex-col justify-between">
+          <div className="bg-bg border border-border p-8 sm:p-10 flex flex-col justify-between">
             <div>
-              <h3 className="font-display text-[28px] font-light text-charcoal mb-7">Contact Details</h3>
+              <h3 className="font-display text-[28px] font-light text-text-primary mb-7">Contact Details</h3>
 
               <div className="space-y-5">
                 {/* Address */}
@@ -40,8 +40,8 @@ export default function Contact() {
                     </svg>
                   </div>
                   <div>
-                    <p className="text-[11px] text-charcoal/40 uppercase tracking-widest mb-1">Address</p>
-                    <p className="text-[15px] text-charcoal/80">The Binary Tower, Business Bay<br />Dubai, UAE</p>
+                    <p className="text-[11px] text-text-secondary uppercase tracking-widest mb-1">Address</p>
+                    <p className="text-[15px] text-text-primary/80">Jumeirah 1<br />Dubai, UAE</p>
                   </div>
                 </div>
 
@@ -53,9 +53,9 @@ export default function Contact() {
                     </svg>
                   </div>
                   <div>
-                    <p className="text-[11px] text-charcoal/40 uppercase tracking-widest mb-1">Phone</p>
-                    <a href="tel:+971501234567" className="text-[15px] text-charcoal/80 hover:text-rose-gold transition-colors">
-                      +971 50 123 4567
+                    <p className="text-[11px] text-text-secondary uppercase tracking-widest mb-1">Phone</p>
+                    <a href="tel:+971500000000" className="text-[15px] text-text-primary/80 hover:text-rose-gold transition-colors">
+                      +971 50 000 0000
                     </a>
                   </div>
                 </div>
@@ -68,9 +68,9 @@ export default function Contact() {
                     </svg>
                   </div>
                   <div>
-                    <p className="text-[11px] text-charcoal/40 uppercase tracking-widest mb-1">Email</p>
-                    <a href="mailto:hello@noorclinic.ae" className="text-[15px] text-charcoal/80 hover:text-rose-gold transition-colors">
-                      hello@noorclinic.ae
+                    <p className="text-[11px] text-text-secondary uppercase tracking-widest mb-1">Email</p>
+                    <a href="mailto:hello@marisclinic.com" className="text-[15px] text-text-primary/80 hover:text-rose-gold transition-colors">
+                      hello@marisclinic.com
                     </a>
                   </div>
                 </div>
@@ -83,9 +83,9 @@ export default function Contact() {
                     </svg>
                   </div>
                   <div>
-                    <p className="text-[11px] text-charcoal/40 uppercase tracking-widest mb-1">WhatsApp</p>
-                    <a href="https://wa.me/971585324519" target="_blank" rel="noopener noreferrer" className="text-[15px] text-charcoal/80 hover:text-rose-gold transition-colors">
-                      +971 50 123 4567
+                    <p className="text-[11px] text-text-secondary uppercase tracking-widest mb-1">WhatsApp</p>
+                    <a href="https://wa.me/971500000000" target="_blank" rel="noopener noreferrer" className="text-[15px] text-text-primary/80 hover:text-rose-gold transition-colors">
+                      +971 50 000 0000
                     </a>
                   </div>
                 </div>
@@ -94,11 +94,11 @@ export default function Contact() {
 
             {/* Hours */}
             <div className="mt-8 pt-6 border-t border-border">
-              <p className="text-[11px] text-charcoal/40 uppercase tracking-widest mb-3">Opening Hours</p>
-              <div className="space-y-1.5 text-[14px] text-charcoal/70">
+              <p className="text-[11px] text-text-secondary uppercase tracking-widest mb-3">Opening Hours</p>
+              <div className="space-y-1.5 text-[14px] text-text-secondary">
                 <p>Mon – Thu, Sat &nbsp;&nbsp; 9:00 am – 8:00 pm</p>
                 <p>Friday &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 2:00 pm – 8:00 pm</p>
-                <p className="text-charcoal/40">Sunday — Closed</p>
+                <p className="text-text-secondary/50">Sunday — Closed</p>
               </div>
             </div>
           </div>

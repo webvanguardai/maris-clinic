@@ -3,14 +3,16 @@
 @tailwind utilities;
 
 :root {
-  --rose-gold: #B5927A;
-  --rose-gold-light: #D4B49E;
-  --rose-gold-dark: #8C6E58;
-  --charcoal: #1A1A1A;
-  --charcoal-soft: #3A3A3A;
+  --gold: #C4845A;
+  --gold-light: #D9A07D;
+  --gold-dark: #A0653A;
+  --bg: #0C0A09;
+  --surface: #141210;
+  --off-white-section: #111009;
+  --text-primary: #F5F0EB;
+  --text-secondary: #9A8A78;
+  --border: #2A2420;
   --white: #FFFFFF;
-  --off-white: #F9F7F5;
-  --border: #E8E2DC;
 }
 
 * {
@@ -24,8 +26,8 @@ html {
 }
 
 body {
-  background-color: var(--white);
-  color: var(--charcoal);
+  background-color: var(--bg);
+  color: var(--text-primary);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -37,8 +39,8 @@ body {
 
 /* Scrollbar */
 ::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: #f1f1f1; }
-::-webkit-scrollbar-thumb { background: var(--rose-gold); border-radius: 3px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
 
 /* Button styles */
 .btn-primary {
@@ -46,21 +48,21 @@ body {
   align-items: center;
   gap: 8px;
   padding: 14px 36px;
-  background-color: var(--rose-gold);
-  color: #fff;
+  background-color: transparent;
+  color: var(--gold);
   font-weight: 500;
   font-size: 14px;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   transition: all 0.3s ease;
-  border: 1.5px solid var(--rose-gold);
+  border: 1.5px solid var(--gold);
 }
 
 .btn-primary:hover {
-  background-color: var(--rose-gold-dark);
-  border-color: var(--rose-gold-dark);
+  background-color: var(--gold);
+  color: var(--bg);
   transform: translateY(-1px);
-  box-shadow: 0 6px 24px rgba(181, 146, 122, 0.35);
+  box-shadow: 0 6px 24px rgba(196, 132, 90, 0.3);
 }
 
 .btn-outline {
@@ -68,19 +70,19 @@ body {
   align-items: center;
   gap: 8px;
   padding: 13px 35px;
-  border: 1.5px solid var(--charcoal);
-  color: var(--charcoal);
+  border: 1.5px solid var(--border);
+  color: var(--text-secondary);
   font-weight: 500;
   font-size: 14px;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   transition: all 0.3s ease;
   background: transparent;
 }
 
 .btn-outline:hover {
-  background-color: var(--charcoal);
-  color: #fff;
+  border-color: var(--gold);
+  color: var(--gold);
   transform: translateY(-1px);
 }
 
@@ -88,15 +90,15 @@ body {
 .section-label {
   font-size: 11px;
   font-weight: 500;
-  letter-spacing: 0.2em;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--rose-gold);
+  color: var(--gold);
 }
 
 /* WhatsApp pulse */
 @keyframes waPulse {
-  0%, 100% { box-shadow: 0 4px 20px rgba(181,146,122,0.45); }
-  50% { box-shadow: 0 4px 36px rgba(181,146,122,0.7), 0 0 0 8px rgba(181,146,122,0.1); }
+  0%, 100% { box-shadow: 0 4px 20px rgba(196,132,90,0.45); }
+  50% { box-shadow: 0 4px 36px rgba(196,132,90,0.7), 0 0 0 8px rgba(196,132,90,0.1); }
 }
 
 /* FAQ accordion */

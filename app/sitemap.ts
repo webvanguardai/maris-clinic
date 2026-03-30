@@ -3,31 +3,31 @@ import { MetadataRoute } from 'next'
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: 'https://noor-clinic.vercel.app',
+      url: 'https://maris-clinic.vercel.app',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 1,
     },
     {
-      url: 'https://noor-clinic.vercel.app/#services',
+      url: 'https://maris-clinic.vercel.app/#treatments',
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.9,
     },
     {
-      url: 'https://noor-clinic.vercel.app/#why',
-      lastModified: new Date(),
-      changeFrequency: 'yearly',
-      priority: 0.7,
-    },
-    {
-      url: 'https://noor-clinic.vercel.app/#testimonials',
+      url: 'https://maris-clinic.vercel.app/#results',
       lastModified: new Date(),
       changeFrequency: 'monthly',
-      priority: 0.7,
+      priority: 0.8,
     },
     {
-      url: 'https://noor-clinic.vercel.app/#contact',
+      url: 'https://maris-clinic.vercel.app/#booking',
+      lastModified: new Date(),
+      changeFrequency: 'yearly',
+      priority: 0.9,
+    },
+    {
+      url: 'https://maris-clinic.vercel.app/#contact',
       lastModified: new Date(),
       changeFrequency: 'yearly',
       priority: 0.8,

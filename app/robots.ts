@@ -7,7 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: '/api/',
     },
-    sitemap: 'https://noor-clinic.vercel.app/sitemap.xml',
-    host: 'https://noor-clinic.vercel.app',
+    sitemap: 'https://maris-clinic.vercel.app/sitemap.xml',
+    host: 'https://maris-clinic.vercel.app',
   }
 }

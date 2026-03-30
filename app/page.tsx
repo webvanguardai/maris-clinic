@@ -11,18 +11,18 @@ import Footer from '@/components/Footer'
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': ['LocalBusiness', 'MedicalClinic'],
-  name: 'Noor Clinic',
-  alternateName: 'Noor Aesthetic Medicine & Wellness',
+  name: 'Maris Aesthetic Clinic',
+  alternateName: 'Maris Clinic Dubai',
   description:
-    'DHA-licensed precision aesthetic clinic in Business Bay, Dubai. Specialising in Botox & fillers, laser skin resurfacing, IV vitamin drips, PRP hair restoration, body sculpting, and skin brightening treatments.',
-  url: 'https://noor-clinic.vercel.app',
-  logo: 'https://noor-clinic.vercel.app/favicon.svg',
-  image: 'https://noor-clinic.vercel.app/og-image.jpg',
-  telephone: '+971-50-123-4567',
-  email: 'hello@noorclinic.ae',
+    'The only Brazilian concept aesthetic clinic in the UAE. DHA-licensed clinic in Jumeirah 1, Dubai. Founded by Mari Santos. Specialising in face injectables, facials, semi-permanent makeup, laser hair removal, body treatments, and hair loss treatments.',
+  url: 'https://maris-clinic.vercel.app',
+  logo: 'https://maris-clinic.vercel.app/favicon.svg',
+  image: 'https://maris-clinic.vercel.app/og-image.jpg',
+  telephone: '+971-50-000-0000',
+  email: 'hello@marisclinic.com',
   address: {
     '@type': 'PostalAddress',
-    streetAddress: 'The Binary Tower, Business Bay',
+    streetAddress: 'Jumeirah 1',
     addressLocality: 'Dubai',
     addressRegion: 'Dubai',
     postalCode: '00000',
@@ -30,8 +30,8 @@ const jsonLd = {
   },
   geo: {
     '@type': 'GeoCoordinates',
-    latitude: 25.1863,
-    longitude: 55.2645,
+    latitude: 25.2048,
+    longitude: 55.2488,
   },
   openingHoursSpecification: [
     {
@@ -51,25 +51,33 @@ const jsonLd = {
   currenciesAccepted: 'AED, USD',
   paymentAccepted: 'Cash, Credit Card',
   areaServed: { '@type': 'City', name: 'Dubai' },
-  hasMap: 'https://maps.google.com/?q=Business+Bay,Dubai',
+  hasMap: 'https://maps.google.com/?q=Jumeirah+1,Dubai',
   aggregateRating: {
     '@type': 'AggregateRating',
     ratingValue: '4.9',
-    reviewCount: '340',
+    reviewCount: '280',
     bestRating: '5',
     worstRating: '1',
   },
-  medicalSpecialty: ['Aesthetic Medicine', 'Dermatology', 'Anti-Aging', 'Hair Restoration'],
+  medicalSpecialty: ['Aesthetic Medicine', 'Dermatology', 'Anti-Aging', 'Semi-Permanent Makeup'],
   availableService: [
-    { '@type': 'MedicalProcedure', name: 'Botox & Fillers' },
-    { '@type': 'MedicalProcedure', name: 'Laser Skin Resurfacing' },
-    { '@type': 'MedicalProcedure', name: 'IV Vitamin Drips' },
-    { '@type': 'MedicalProcedure', name: 'PRP Hair Restoration' },
-    { '@type': 'MedicalProcedure', name: 'Body Sculpting (Emsculpt)' },
-    { '@type': 'MedicalProcedure', name: 'Skin Brightening Treatments' },
+    { '@type': 'MedicalProcedure', name: 'Face Injectables (Botox & Fillers)' },
+    { '@type': 'MedicalProcedure', name: 'Face Treatments' },
+    { '@type': 'MedicalProcedure', name: 'Facials (HydraFacial, 24K Gold)' },
+    { '@type': 'MedicalProcedure', name: 'Semi-Permanent Makeup' },
+    { '@type': 'MedicalProcedure', name: 'Laser Hair Removal' },
+    { '@type': 'MedicalProcedure', name: 'Body Treatments' },
+    { '@type': 'MedicalProcedure', name: 'Hair Loss Treatments' },
+    { '@type': 'MedicalProcedure', name: 'Treatments for Men' },
   ],
+  founder: {
+    '@type': 'Person',
+    name: 'Mari Santos',
+    description: 'Brazilian aesthetic expert with 10+ years in the beauty industry, based in Dubai since 2017',
+  },
   sameAs: [
-    'https://www.instagram.com/noorclinic.ae',
+    'https://www.instagram.com/marisclinic',
+    'https://marisclinic.com',
   ],
 }
 
@@ -82,7 +90,7 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
 
-      <main className="bg-white text-charcoal overflow-x-hidden">
+      <main className="bg-bg text-text-primary overflow-x-hidden">
         <Nav />
         <Hero />
         <TrustBar />
@@ -95,23 +103,23 @@ export default function Home() {
 
         {/* WhatsApp Floating Button */}
         <a
-          href="https://wa.me/971585324519?text=Hello%20Noor%20Clinic%2C%20I%27d%20like%20to%20book%20a%20consultation"
+          href="https://wa.me/971500000000?text=Hello%20Maris%20Clinic%2C%20I%27d%20like%20to%20book%20a%20consultation"
           target="_blank"
           rel="noopener noreferrer"
-          aria-label="Chat with Noor Clinic on WhatsApp"
+          aria-label="Chat with Maris Clinic on WhatsApp"
           style={{
             position: 'fixed',
             bottom: '28px',
             right: '28px',
             zIndex: 9999,
-            backgroundColor: '#B5927A',
+            backgroundColor: '#C4845A',
             borderRadius: '50%',
             width: '58px',
             height: '58px',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            boxShadow: '0 4px 20px rgba(181,146,122,0.45)',
+            boxShadow: '0 4px 20px rgba(196,132,90,0.45)',
             animation: 'waPulse 2.5s ease-in-out infinite',
             transition: 'transform 0.2s ease',
           }}
